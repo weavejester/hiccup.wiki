@@ -10,6 +10,8 @@ Into strings of HTML like this:
 <a href="http://github.com">GitHub</div>
 ```
 
+Using the [`hiccup.core/html`][1] macro.
+
 The Clojure data structure is a vector that takes one of the following forms:
 
 ```clojure
@@ -26,6 +28,8 @@ All subsequent items in the vector are treated as the element body. This can inc
 ```clojure
 [:p "Hello " [:em "World!"]]
 ```
+
+[1]: http://weavejester.github.com/hiccup/hiccup.core-api.html#hiccup.core/html
 
 ### CSS-style sugar
 
