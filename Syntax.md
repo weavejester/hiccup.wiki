@@ -1,5 +1,3 @@
-### Basic Syntax
-
 Hiccup turns Clojure data structures like this:
 
 ```clojure
@@ -23,5 +21,29 @@ The first item in the vector is the tag name. It is mandatory, and should be a k
 
 The second item may optionally be a map of attributes.
 
-All subsequent items in the vector are treated as the element body. This can include string or more tag vectors.
+All subsequent items in the vector are treated as the element body. This can include strings or nested tag vectors.
 
+### CSS-style sugar
+
+Hiccup provides a convenient shortcut for adding `id` and `class` attributes to an element. Instead of writing:
+
+```clojure
+[:div {:id "email" :class "selected starred"} "..."]
+```
+
+You can write:
+
+```clojure
+[:div#email.selected.starred "..."]
+```
+
+As in CSS, the word after the "#" denotes the element's ID, and the word after each "." denotes the element's classes.
+
+There may be multiple classes, but there can only be one ID. Additionally, the ID must always come first, so `div#foo.bar` would work, but `div.foo#bar` would not.
+
+You can add a class on its own, or an ID on its own:
+
+```clojure
+[:div#post "..."]
+[:div.comment "..."]
+```
