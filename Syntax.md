@@ -21,7 +21,11 @@ The first item in the vector is the tag name. It is mandatory, and should be a k
 
 The second item may optionally be a map of attributes.
 
-All subsequent items in the vector are treated as the element body. This can include strings or nested tag vectors.
+All subsequent items in the vector are treated as the element body. This can include strings or nested tag vectors, for example:
+
+```clojure
+[:p "Hello " [:em "World!"]]
+```
 
 ### CSS-style sugar
 
