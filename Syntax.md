@@ -1,3 +1,5 @@
+### Basic Syntax
+
 Hiccup turns Clojure data structures like this:
 
 ```clojure
@@ -17,4 +19,9 @@ The Clojure data structure is a vector that takes one of the following forms:
 [tag attributes & body]
 ```
 
-The attributes and body are optional, but the vector much always have a string, symbol or keyword that denotes the tag name of the element.
+The first item in the vector is the tag name. It is mandatory, and should be a keyword, string or symbol.
+
+The second item may optionally be a map of attributes.
+
+All subsequent items in the vector are treated as the element body. This can include string or more tag vectors.
+
