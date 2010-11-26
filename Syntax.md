@@ -55,3 +55,23 @@ You can add a class on its own, or an ID on its own:
 [:div#post "..."]
 [:div.comment "..."]
 ```
+
+### Expanding seqs
+
+If you include a Clojure seq in the body of an element vector:
+
+```clojure
+[:div (list "Hello" "World")]
+```
+
+This is equivalent to:
+
+```clojure
+[:div "Hello" "World"]
+```
+
+In other words, the seq is "expanded" out into the body. This is particularly useful for macros like `for`:
+
+```clojure
+[:ul (for [x coll] [:li x])]
+```
