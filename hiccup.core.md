@@ -7,9 +7,4 @@
 
 The `hiccup.core/html` macro compiles Clojure data structures into a string of HTML.
 
-```clojure
-user=> (use 'hiccup.core)
-nil
-user=> (html [:p "Hello World"])
-"<p>Hello World</p>"
-```
+See [[Syntax]] for a detailed explanation of the syntax.
