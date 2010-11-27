@@ -1,4 +1,4 @@
-### html macro
+### html <small>(macro)</small>
 
 ```clojure
 (html & contents
