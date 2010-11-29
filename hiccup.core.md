@@ -17,10 +17,10 @@ The mode determines how elements without a closing tag are rendered, and how boo
 
 ```clojure
 (html {:mode :xml} [:input {:type "check", :checked true}])
-=> "<input type=\"check\" checked=\"checked\" />"
+=> "<input type='check' checked='checked' />"
 
 (html {:mode :html} [:input {:type "check", :checked :true}])
-=> "<input type=\"check\" checked>"
+=> "<input type='check' checked>"
 ```
 
 ### escape-html
