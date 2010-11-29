@@ -60,3 +60,24 @@ Is the same as:
 (defn message [text]
   (html [:div.message text]))
 ```
+
+### defelem
+
+```clojure
+(defelem name & fdecl)
+```
+
+Defines a function that accepts an optional attribute map. The function must return an element vector.
+
+For example:
+
+```clojure
+(defelem image [src]
+  [:image {:src src}])
+
+(image "foo.png")
+=> [:image {:src "foo.png"}]
+
+(image {:class "foo"} "foo.png")
+=> [:image {:class "foo", :src "foo.png"}]
+```
