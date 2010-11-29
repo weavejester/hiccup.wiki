@@ -5,15 +5,23 @@
 (html options & contents)
 ```
 
-The `hiccup.core/html` macro is a simple DSL for generating strings of HTML from Clojure data structures.
+A macro for generating strings of HTML from Clojure data structures. See: [[Syntax]]
 
 #### Options
 
-An option map can be supplied as the first argument. Currently the only option is `:mode`. The mode defines how the macro renders elements.
+An option map can be supplied as the first argument. Currently the only option is `:mode`. The mode defines how the macro renders elements, and three modes supported: :xml, :sgml and :html.
 
-#### Syntax
+The :xml mode is for the XHTML family, :sgml is used for HTML 4 and older, and :html is for HTML 5. At the moment there's no practical difference between the :sgml and :html modes, but that may change in future.
 
-See: [[Syntax]]
+The mode determines how elements without a closing tag are rendered, and how boolean attributes are displayed.
+
+```clojure
+(html {:mode :xml} [:input {:type "check", :checked true}])
+=> "<input type=\"check\" checked=\"checked\" />"
+
+(html {:mode :html} [:input {:type "check", :checked :true}])
+=> "<input type=\"check\" checked>"
+```
 
 ### escape-html
 
@@ -25,8 +33,8 @@ See: [[Syntax]]
 Escapes special characters in a string of text so they are rendered correctly in HTML. For example:
 
 ```clojure
-user=> (escape-html "<foo>")
-"&lt;foo&gt;"
+(escape-html "<foo>")
+=> "&lt;foo&gt;"
 ```
 
 The var `h` is an alias to the `escape-html` function.
