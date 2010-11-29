@@ -40,3 +40,23 @@ Escapes special characters in a string of text so they are rendered correctly in
 The var `h` is an alias to the `escape-html` function.
 
 As general practise, all user data should be made safe with `escape-html`, otherwise it is possible XSS attacks could occur.
+
+### defhtml
+
+```clojure
+(defhtml name & fdecl)
+```
+
+Defines a function which has its output wrapped in the `html` macro. So this:
+
+```clojure
+(defhtml message [text]
+  [:div.message text])
+```
+
+Is the same as:
+
+```clojure
+(defn message [text]
+  (html [:div.message text]))
+```
