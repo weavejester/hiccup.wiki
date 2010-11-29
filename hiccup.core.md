@@ -1,4 +1,4 @@
-## html <small>(macro)</small>
+### html <small>(macro)</small>
 
 ```clojure
 (html & contents)
@@ -15,7 +15,7 @@ An option map can be supplied as the first argument. Currently the only option i
 
 See: [[Syntax]]
 
-## escape-html <small>(function)</small>
+### escape-html <small>(function)</small>
 
 ```clojure
 (escape-html text)
