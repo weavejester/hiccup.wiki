@@ -81,6 +81,8 @@ Is the same as:
 (defelem name & fdecl)
 ```
 
+### Description
+
 Defines a function that accepts an optional attribute map. The function must return an element vector.
 
 ### Examples
