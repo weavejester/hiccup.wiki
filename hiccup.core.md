@@ -1,13 +1,17 @@
-### html
+## html
+
+### Usage
 
 ```clojure
 (html & contents)
 (html options & contents)
 ```
 
+### Description
+
 A macro for generating strings of HTML from Clojure data structures. See: [[Syntax]]
 
-#### Options
+### Options
 
 An option map can be supplied as the first argument. Currently the only option is `:mode`. The mode defines how the macro renders elements, and three modes supported: :xml, :sgml and :html.
 
