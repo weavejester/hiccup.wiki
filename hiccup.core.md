@@ -27,12 +27,16 @@ The mode determines how elements without a closing tag are rendered, and how boo
 => "<input type='check' checked>"
 ```
 
-### escape-html
+## escape-html
+
+### Usage
 
 ```clojure
 (escape-html text)
 (h text)
 ```
+
+### Description
 
 Escapes special characters in a string of text so they are rendered correctly in HTML. For example:
 
@@ -43,13 +47,17 @@ Escapes special characters in a string of text so they are rendered correctly in
 
 The var `h` is an alias to the `escape-html` function.
 
-As general practise, all user data should be made safe with `escape-html`, otherwise it is possible XSS attacks could occur.
+As general practice, all user data should be made safe with `escape-html`, otherwise it is possible XSS attacks could occur.
 
-### defhtml
+## defhtml
+
+### Usage
 
 ```clojure
 (defhtml name & fdecl)
 ```
+
+### Description
 
 Defines a function which has its output wrapped in the `html` macro. So this:
 
@@ -65,7 +73,9 @@ Is the same as:
   (html [:div.message text]))
 ```
 
-### defelem
+## defelem
+
+### Usage
 
 ```clojure
 (defelem name & fdecl)
@@ -73,7 +83,7 @@ Is the same as:
 
 Defines a function that accepts an optional attribute map. The function must return an element vector.
 
-For example:
+### Examples
 
 ```clojure
 (defelem image [src]
