@@ -7,7 +7,7 @@ Hiccup turns Clojure data structures like this:
 Into strings of HTML like this:
 
 ```html
-<a href="http://github.com">GitHub</div>
+<a href="http://github.com">GitHub</a>
 ```
 
 Using the [`hiccup.core/html`][1] macro.
