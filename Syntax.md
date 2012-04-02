@@ -12,7 +12,7 @@ Into strings of HTML like this:
 <a href="http://github.com">GitHub</a>
 ```
 
-Using the [`hiccup.core/html`][1] macro.
+Using the [hiccup.core/html][1] macro.
 
 The Clojure data structure is a vector that takes one of the following forms:
 
