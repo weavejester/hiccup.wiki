@@ -31,7 +31,7 @@ All subsequent items in the vector are treated as the element body. This can inc
 [:p "Hello " [:em "World!"]]
 ```
 
-[1]: http://weavejester.github.com/hiccup/hiccup.core-api.html#hiccup.core/html
+[1]: http://weavejester.github.com/hiccup/hiccup.core.html#var-html
 
 ## CSS-style sugar
 
