@@ -1,3 +1,5 @@
+## Basic Syntax
+
 Hiccup turns Clojure data structures like this:
 
 ```clojure
@@ -31,7 +33,7 @@ All subsequent items in the vector are treated as the element body. This can inc
 
 [1]: http://weavejester.github.com/hiccup/hiccup.core-api.html#hiccup.core/html
 
-### CSS-style sugar
+## CSS-style sugar
 
 Hiccup provides a convenient shortcut for adding `id` and `class` attributes to an element. Instead of writing:
 
@@ -56,7 +58,7 @@ You can add a class on its own, or an ID on its own:
 [:div.comment "..."]
 ```
 
-### Expanding seqs
+## Expanding seqs
 
 If you include a Clojure seq in the body of an element vector:
 
