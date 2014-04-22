@@ -78,4 +78,4 @@ In other words, the seq is "expanded" out into the body. This is particularly us
 [:ul (for [x coll] [:li x])]
 ```
 
-Note that while lists are considered to be seqs by Clojure, vectors and sets are not.
+Note that while lists are considered to be seqs by Hiccup, vectors and sets are not.
