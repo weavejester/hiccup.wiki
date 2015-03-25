@@ -51,7 +51,7 @@ As in CSS, the word after the "#" denotes the element's ID, and the word after e
 
 There may be multiple classes, but there can only be one ID. Additionally, the ID must always come first, so `div#foo.bar` would work, but `div.foo#bar` would not.
 
-You can add a class on its own, or an ID on its own:
+You can add an ID on its own, or a class on its own:
 
 ```clojure
 [:div#post "..."]
