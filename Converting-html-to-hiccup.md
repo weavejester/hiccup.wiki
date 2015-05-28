@@ -5,3 +5,5 @@ https://github.com/davidsantiago/hickory
 https://github.com/nathell/clj-tagsoup
 
 https://github.com/hozumi/hiccup-bridge
+
+http://html2hiccup.buttercloud.com/
