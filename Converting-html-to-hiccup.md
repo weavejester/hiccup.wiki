@@ -1,4 +1,4 @@
-Here are three tools capable of converting HTML to Hiccup:
+Here are several tools capable of converting HTML to Hiccup:
 
 https://github.com/davidsantiago/hickory
 
