@@ -7,3 +7,5 @@ https://github.com/nathell/clj-tagsoup
 https://github.com/hozumi/hiccup-bridge
 
 http://html2hiccup.buttercloud.com/
+
+http://htmltohiccup.herokuapp.com/
