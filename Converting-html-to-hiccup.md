@@ -10,3 +10,5 @@ http://html2hiccup.buttercloud.com/
 
 http://coldnew.github.io/html2hiccup/
 
+https://github.com/kwrooijen/hiccup-cli
+
